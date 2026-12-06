@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skill Analyzer</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 760px; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; }
+  .bar-row { display: flex; align-items: center; gap: .5rem; margin: .25rem 0; }
+  .bar-name { width: 9rem; }
+  .bar { background: #4f7cff; height: 1rem; border-radius: 3px; }
+  .bar.cv { background: #2fa36b; }
+  .muted { color: #666; font-size: .9rem; }
+  h2 { margin-top: 2rem; }
+</style>
+</head>
+<body>
+<h1>📊 Skill Analyzer</h1>
+<p class="muted" id="meta">טוען…</p>
+<h2>🔥 מיומנויות מבוקשות</h2><div id="skills"></div>
+<p class="muted">ירוק = קיים בקו"ח</p>
+<h2>🎯 פערים וסילבוס</h2><div id="gaps"></div>
+<h2>✅ משימת השבוע</h2><p id="task"></p>
+<h2>🛠️ מיני פרויקט</h2><p id="project"></p>
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+fetch('data/snapshot.json', { cache: 'no-store' }).then((r) => r.json()).then((d) => {
+  $('meta').textContent = `ריצה אחרונה: ${new Date(d.run_at).toLocaleString('he-IL')} · ${d.new_jobs} משרות חדשות · ${d.total_jobs} בחלון 30 יום`;
+  const max = Math.max(1, ...d.top_skills.map((s) => s.pct_of_jobs));
+  $('skills').innerHTML = d.top_skills.map((s) =>
+    `<div class="bar-row"><span class="bar-name">${esc(s.name)}</span><div class="bar ${s.in_cv ? 'cv' : ''}" style="width:${(s.pct_of_jobs / max) * 60}%"></div><span>${esc(s.pct_of_jobs)}%</span></div>`).join('');
+  $('gaps').innerHTML = d.gap_skills.map((g) => {
+    const syl = d.syllabus.find((s) => s.skill === g.name);
+    const res = syl ? syl.resources.map((r) => `<li><a href="${esc(r.url)}">${esc(r.title)}</a></li>`).join('') : '';
+    return `<h3>${esc(g.name)}</h3><p>${esc(g.reason)}</p>${syl ? `<p class="muted">${esc(syl.topics.join(' · '))}</p><ul>${res}</ul>` : ''}`;
+  }).join('');
+  $('task').textContent = d.weekly_task;
+  $('project').textContent = `${d.mini_project.title}: ${d.mini_project.description}`;
+}).catch(() => { $('meta').textContent = 'אין נתונים עדיין — הרץ את ה-workflow.'; });
+</script>
+</body>
+</html>
