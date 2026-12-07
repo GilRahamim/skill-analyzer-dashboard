@@ -1,161 +1,166 @@
 {
   "version": 1,
-  "run_at": "2026-12-07T14:07:11.068Z",
-  "run_id": "48",
-  "total_jobs": 35,
-  "new_jobs": 35,
+  "run_at": "2026-12-07T14:37:26.911Z",
+  "run_id": "49",
+  "total_jobs": 24,
+  "new_jobs": 24,
   "by_source": {
     "lever": 5,
     "comeet": 2,
-    "manual": 5,
-    "serpapi": 13,
+    "serpapi": 2,
     "greenhouse": 2,
-    "linkedin": 8
+    "linkedin": 13
   },
   "top_skills": [
     {
       "name": "Python",
-      "count": 17,
-      "pct_of_jobs": 48.6,
-      "in_cv": true
-    },
-    {
-      "name": "LLM",
-      "count": 9,
-      "pct_of_jobs": 25.7,
+      "count": 14,
+      "pct_of_jobs": 58.3,
       "in_cv": true
     },
     {
       "name": "C++",
-      "count": 7,
-      "pct_of_jobs": 20,
+      "count": 10,
+      "pct_of_jobs": 41.7,
       "in_cv": true
     },
     {
       "name": "Linux",
-      "count": 7,
-      "pct_of_jobs": 20,
-      "in_cv": true
-    },
-    {
-      "name": "Machine Learning",
-      "count": 6,
-      "pct_of_jobs": 17.1,
+      "count": 8,
+      "pct_of_jobs": 33.3,
       "in_cv": true
     },
     {
       "name": "SQL",
       "count": 6,
-      "pct_of_jobs": 17.1,
+      "pct_of_jobs": 25,
       "in_cv": true
     },
     {
-      "name": "n8n",
+      "name": "Git",
       "count": 5,
-      "pct_of_jobs": 14.3,
-      "in_cv": false
-    },
-    {
-      "name": "RAG",
-      "count": 5,
-      "pct_of_jobs": 14.3,
+      "pct_of_jobs": 20.8,
       "in_cv": true
     },
     {
-      "name": "APIs",
-      "count": 4,
-      "pct_of_jobs": 11.4,
-      "in_cv": false
+      "name": "TypeScript",
+      "count": 5,
+      "pct_of_jobs": 20.8,
+      "in_cv": true
     },
     {
-      "name": "CI/CD",
+      "name": "AWS",
       "count": 4,
-      "pct_of_jobs": 11.4,
+      "pct_of_jobs": 16.7,
       "in_cv": false
     },
     {
       "name": "Docker",
       "count": 4,
-      "pct_of_jobs": 11.4,
+      "pct_of_jobs": 16.7,
       "in_cv": true
     },
     {
-      "name": "Git",
+      "name": "Machine Learning",
       "count": 4,
-      "pct_of_jobs": 11.4,
+      "pct_of_jobs": 16.7,
       "in_cv": true
     },
     {
-      "name": "TypeScript",
-      "count": 4,
-      "pct_of_jobs": 11.4,
+      "name": "CI/CD",
+      "count": 3,
+      "pct_of_jobs": 12.5,
+      "in_cv": false
+    },
+    {
+      "name": "Go",
+      "count": 3,
+      "pct_of_jobs": 12.5,
+      "in_cv": false
+    },
+    {
+      "name": "Java",
+      "count": 3,
+      "pct_of_jobs": 12.5,
+      "in_cv": true
+    },
+    {
+      "name": "React",
+      "count": 3,
+      "pct_of_jobs": 12.5,
       "in_cv": true
     },
     {
       "name": "JavaScript",
-      "count": 3,
-      "pct_of_jobs": 8.6,
+      "count": 2,
+      "pct_of_jobs": 8.3,
       "in_cv": false
     },
     {
-      "name": "LangChain",
-      "count": 3,
-      "pct_of_jobs": 8.6,
-      "in_cv": true
+      "name": "Jira",
+      "count": 2,
+      "pct_of_jobs": 8.3,
+      "in_cv": false
     }
   ],
   "top3_hot": [
     {
       "name": "Python",
-      "pct_of_jobs": 48.6,
-      "why_it_matters": "שפת הבסיas המרכזית לפיתוח מערכות בינה מלאכותית ואוטומציה בשוק"
-    },
-    {
-      "name": "LLM",
-      "pct_of_jobs": 25.7,
-      "why_it_matters": "הטכנולוגיה המבוקשת ביותר כיום לשילוב מודלי שפה גדולים בארגונים"
+      "pct_of_jobs": 58.3,
+      "why_it_matters": "שפת הבסיas המרכזית לפיתוח מערכות בינה מלאכותית ואוטומציה המופיעה ברוב המוחלט של המשרות בשוק"
     },
     {
       "name": "C++",
-      "pct_of_jobs": 20,
-      "why_it_matters": "נדרשת לפיתוח מערכות הדורשות ביצועים גבוהים ואופטימיזציה"
+      "pct_of_jobs": 41.7,
+      "why_it_matters": "נדרשת עבור מערכות בזמן אמת ויישומים הדורשים ביצועים גבוהים בהנדסת תוכנה"
+    },
+    {
+      "name": "Linux",
+      "pct_of_jobs": 33.3,
+      "why_it_matters": "סביבת ההפעלה המרכזית להרצת מודלים ותשתיות ענן בשוק"
     }
   ],
   "gap_skills": [
     {
-      "name": "n8n",
-      "reason": "כלי אוטומציה מוביל שחסר בקורות החיים שלך ונדרש למשרות אוטומציה",
-      "expected_impact": "יגדיל משמעותית את ההתאמה למשרות המשלבות פיתוח עם אוטומציה עסקיות"
+      "name": "AWS",
+      "reason": "חסר בקורות החיים אך נדרש במספר משמעותי של משרות תשתיות וענן",
+      "expected_impact": "יפתח בפניך אפשרויות להשתלב במשרות המשלבות פיתוח והרצת מודלים בענן"
     },
     {
       "name": "CI/CD",
-      "reason": "כלי פיתוח סטנדרטיים לתשתיות שלא מופיעים כרגע בניסיון שלך",
-      "expected_impact": "יציג יכולת עבודה בסביבת פרודקשן ופיתוח תוכנה מקצועית"
+      "reason": "כלי מרכזי באוטומציה של תהליכי פיתוח והטמעה שאינו מוזכר בקורות החיים",
+      "expected_impact": "ישפר דרמטית את ההבנה שלך בתהליכי פרודקשן ועבודה צוותית מודרנית"
+    },
+    {
+      "name": "Kubernetes",
+      "reason": "כלי סטנדרטי לניהול קונטיינרים ופריסת שירותי בינה מלאכותית בסקל",
+      "expected_impact": "יתרון משמעותי במשרות פודקשן אבטחה ותשתיות מתקדמות"
     }
   ],
   "syllabus": [
     {
-      "skill": "n8n",
+      "skill": "AWS",
       "topics": [
-        "הכרת ממשק ונוסחאות",
-        "בניית תהליכי אוטומציה מורכבים",
-        "חיבור API חיצוניים"
+        "IAM and Security",
+        "EC2 and S3",
+        "Lambda and Serverless"
       ],
       "resources": [
         {
-          "title": "n8n Documentation",
-          "url": "https://docs.n8n.io/"
+          "title": "AWS Documentation",
+          "url": "https://docs.aws.amazon.com/"
         }
       ]
     }
   ],
-  "weekly_task": "צור תהליך אוטומציה בסיסי באמצעות n8n המקבל נתונים מ־API חיצוני ושומר אותם במסד נתונים",
+  "weekly_task": "הקמת חשבון ניסיון ב-AWS והרצת סקריפט פייתון פשוט שמעלה קובץ ל-S3",
   "mini_project": {
-    "title": "מערכת אוטומציה עסקית עם n8n",
-    "description": "בניית תהליך אוטומציה מקצה לקצה המשלב קריאות API ועיבוד נתונים אוטומטי",
+    "title": "פריסת מערכת RAG לענן",
+    "description": "העלאת פרויקט ה-RAG הקיים שלך לשירותי ענן של AWS כולל יצירת API בסיסי",
     "skills_used": [
-      "n8n",
-      "APIs"
+      "AWS",
+      "Python",
+      "Docker"
     ]
   }
 }
