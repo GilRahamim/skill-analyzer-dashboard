@@ -1,174 +1,121 @@
 {
   "version": 1,
-  "run_at": "2026-12-07T12:28:40.700Z",
-  "run_id": "23",
-  "total_jobs": 1,
-  "new_jobs": 1,
+  "run_at": "2026-12-07T12:41:20.190Z",
+  "run_id": "30",
+  "total_jobs": 5,
+  "new_jobs": 5,
   "by_source": {
-    "manual": 1
+    "manual": 5
   },
   "top_skills": [
     {
-      "name": "AWS",
-      "count": 1,
-      "pct_of_jobs": 100,
-      "in_cv": false
-    },
-    {
-      "name": "Docker",
-      "count": 1,
-      "pct_of_jobs": 100,
+      "name": "LLM",
+      "count": 4,
+      "pct_of_jobs": 80,
       "in_cv": true
     },
     {
-      "name": "Git",
-      "count": 1,
-      "pct_of_jobs": 100,
+      "name": "Python",
+      "count": 3,
+      "pct_of_jobs": 60,
       "in_cv": true
     },
     {
-      "name": "Kubernetes",
-      "count": 1,
-      "pct_of_jobs": 100,
+      "name": "RAG",
+      "count": 3,
+      "pct_of_jobs": 60,
+      "in_cv": true
+    },
+    {
+      "name": "JavaScript",
+      "count": 2,
+      "pct_of_jobs": 40,
       "in_cv": false
     },
     {
       "name": "LangChain",
       "count": 1,
-      "pct_of_jobs": 100,
+      "pct_of_jobs": 20,
       "in_cv": true
     },
     {
-      "name": "LLM",
+      "name": "LangGraph",
       "count": 1,
-      "pct_of_jobs": 100,
+      "pct_of_jobs": 20,
       "in_cv": true
     },
     {
-      "name": "N8n",
+      "name": "Machine Learning",
       "count": 1,
-      "pct_of_jobs": 100,
-      "in_cv": false
-    },
-    {
-      "name": "Python",
-      "count": 1,
-      "pct_of_jobs": 100,
+      "pct_of_jobs": 20,
       "in_cv": true
-    },
-    {
-      "name": "RAG",
-      "count": 1,
-      "pct_of_jobs": 100,
-      "in_cv": true
-    },
-    {
-      "name": "REST APIs",
-      "count": 1,
-      "pct_of_jobs": 100,
-      "in_cv": false
     },
     {
       "name": "SQL",
       "count": 1,
-      "pct_of_jobs": 100,
+      "pct_of_jobs": 20,
       "in_cv": true
     },
     {
       "name": "TypeScript",
       "count": 1,
-      "pct_of_jobs": 100,
+      "pct_of_jobs": 20,
       "in_cv": true
     }
   ],
   "top3_hot": [
     {
-      "name": "Python",
-      "pct_of_jobs": 100,
-      "why_it_matters": "שפת הבסיas המרכזית לפיתוח מערכות בינה מלאכותית ואוטומציה."
-    },
-    {
       "name": "LLM",
-      "pct_of_jobs": 100,
-      "why_it_matters": "טכנולוגיית ליבה לפיתוח יישומים מבוססי מודלי שפה גדולים."
+      "pct_of_jobs": 80,
+      "why_it_matters": "מדובר במיומנות הנדרשת ביותר בשוק עבור מפתחי בינה מלאכותית בתחילת הדרך, המהווה את הבסיס לפיתוח מערכות חכמות."
     },
     {
-      "name": "Docker",
-      "pct_of_jobs": 100,
-      "why_it_matters": "כלי חיוני לאריזה והרצת יישומים בסביבות עבודה שונות."
+      "name": "Python",
+      "pct_of_jobs": 60,
+      "why_it_matters": "שפת התכנות המרכזית לפיתוח מודלים, אוטומציות וסוכני בינה מלאכותית."
+    },
+    {
+      "name": "RAG",
+      "pct_of_jobs": 60,
+      "why_it_matters": "ארכיטקטורה קריטית לחיבור מודלי שפה למידע פנים ארגוני, תחום מבוקש מאוד במשרות ג'וניור."
     }
   ],
   "gap_skills": [
     {
-      "name": "AWS",
-      "reason": "חסר בקורות החיים ונדרש לפריסת יישומי ענן.",
-      "expected_impact": "יכולת לתכנן ולנהל ארכיטקטורת ענן עבור מודלי בינה מלאכותית."
+      "name": "JavaScript",
+      "reason": "חסר בקורות החיים ומופיע בקרב ארבעים אחוז מהמשרות, נדרש לפיתוח ממשקי משתמש ואינטגרציות ווב.",
+      "expected_impact": "יכולת לפתוח משרות המשלבות פיתוח צד לקוח לצד מערכות הבינה המלאכותית."
     },
     {
-      "name": "Kubernetes",
-      "reason": "חסר בקורות החיים ונדרש לניהול קונטיינרים מתקדם.",
-      "expected_impact": "יתרון בולט בראיונות עבודה לתפקידי תשתיות בינה מלאכותית."
-    },
-    {
-      "name": "N8n",
-      "reason": "חסר בקורות החיים ונדרש לאוטומציות מתקדמות.",
-      "expected_impact": "יכולת בניית תהליכי עבודה אוטומטיים וחיבור בין מערכות שונות."
+      "name": "TypeScript",
+      "reason": "מופיע בדרישות השוק אך אינו מופיע בקורות החיים של המועמד.",
+      "expected_impact": "יתרון משמעותי בחברות טכנולוגיה המפתחות סביב סביבת פיתוח מודרנית מטיפוס מוגדר."
     }
   ],
   "syllabus": [
     {
-      "skill": "AWS",
+      "skill": "JavaScript",
       "topics": [
-        "EC2",
-        "S3",
-        "Lambda",
-        "IAM"
+        "יסודות השפה ותחביר מתקדם",
+        "עבודה אסינכרונית ופונקציות חץ",
+        "אינטגרציה עם ממשקי תכנות יישומים ברשת"
       ],
       "resources": [
         {
-          "title": "AWS Documentation",
-          "url": "https://docs.aws.amazon.com/"
-        }
-      ]
-    },
-    {
-      "skill": "Kubernetes",
-      "topics": [
-        "Pods",
-        "Deployments",
-        "Services",
-        "kubectl"
-      ],
-      "resources": [
-        {
-          "title": "Kubernetes Documentation",
-          "url": "https://kubernetes.io/docs/"
-        }
-      ]
-    },
-    {
-      "skill": "N8n",
-      "topics": [
-        "Workflows",
-        "Webhooks",
-        "Nodes integration"
-      ],
-      "resources": [
-        {
-          "title": "N8n Documentation",
-          "url": "https://docs.n8n.io/"
+          "title": "מדריך JavaScript ב-MDN",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
         }
       ]
     }
   ],
-  "weekly_task": "התקנת כלי פיתוח והרצת קונטיינר בסיסי באמצעות Docker עם קוד Python.",
+  "weekly_task": "לתרגל פיתוח סקריפט בסיסי ב-JavaScript לביצוע קריאות רשת אל ממשק תכנות יישומים של מודל שפה.",
   "mini_project": {
-    "title": "אוטומציית ענן בסיסית",
-    "description": "בניית תהליך אוטומטי המעלה קובץ ל-AWS S3 באמצעות סקריפט Python בתוך קונטיינר Docker.",
+    "title": "לוח בקרה מבוסס ווב למעקב משרות",
+    "description": "בניית ממשק משתמש פשוט ב-JavaScript המציג את נתוני סוכן חיפוש המשרות שפותח בפייתון.",
     "skills_used": [
-      "AWS",
-      "Docker",
-      "Python"
+      "JavaScript",
+      "Python",
+      "Streamlit"
     ]
   }
 }
