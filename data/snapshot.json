@@ -1,162 +1,167 @@
 {
   "version": 1,
-  "run_at": "2026-12-07T12:59:33.684Z",
-  "run_id": "41",
-  "total_jobs": 5,
-  "new_jobs": 5,
+  "run_at": "2026-12-07T13:09:25.470Z",
+  "run_id": "43",
+  "total_jobs": 17,
+  "new_jobs": 17,
   "by_source": {
-    "manual": 5
+    "manual": 5,
+    "serpapi": 12
   },
   "top_skills": [
     {
+      "name": "LLM",
+      "count": 7,
+      "pct_of_jobs": 41.2,
+      "in_cv": true
+    },
+    {
+      "name": "Python",
+      "count": 6,
+      "pct_of_jobs": 35.3,
+      "in_cv": true
+    },
+    {
       "name": "n8n",
       "count": 5,
-      "pct_of_jobs": 100,
+      "pct_of_jobs": 29.4,
       "in_cv": false
+    },
+    {
+      "name": "RAG",
+      "count": 5,
+      "pct_of_jobs": 29.4,
+      "in_cv": true
     },
     {
       "name": "APIs",
       "count": 4,
-      "pct_of_jobs": 80,
+      "pct_of_jobs": 23.5,
       "in_cv": false
     },
     {
-      "name": "LLM",
-      "count": 4,
-      "pct_of_jobs": 80,
+      "name": "CI/CD",
+      "count": 3,
+      "pct_of_jobs": 17.6,
+      "in_cv": false
+    },
+    {
+      "name": "LangChain",
+      "count": 3,
+      "pct_of_jobs": 17.6,
       "in_cv": true
     },
     {
       "name": "Make",
       "count": 3,
-      "pct_of_jobs": 60,
+      "pct_of_jobs": 17.6,
       "in_cv": false
-    },
-    {
-      "name": "Python",
-      "count": 3,
-      "pct_of_jobs": 60,
-      "in_cv": true
-    },
-    {
-      "name": "RAG",
-      "count": 3,
-      "pct_of_jobs": 60,
-      "in_cv": true
     },
     {
       "name": "Zapier",
       "count": 3,
-      "pct_of_jobs": 60,
-      "in_cv": false
-    },
-    {
-      "name": "JavaScript",
-      "count": 2,
-      "pct_of_jobs": 40,
-      "in_cv": false
-    },
-    {
-      "name": "REST APIs",
-      "count": 2,
-      "pct_of_jobs": 40,
+      "pct_of_jobs": 17.6,
       "in_cv": false
     },
     {
       "name": "AI agents",
-      "count": 1,
-      "pct_of_jobs": 20,
+      "count": 2,
+      "pct_of_jobs": 11.8,
       "in_cv": true
     },
     {
-      "name": "AI APIs",
-      "count": 1,
-      "pct_of_jobs": 20,
+      "name": "Angular",
+      "count": 2,
+      "pct_of_jobs": 11.8,
       "in_cv": false
     },
     {
-      "name": "BigQuery",
-      "count": 1,
-      "pct_of_jobs": 20,
+      "name": "C#",
+      "count": 2,
+      "pct_of_jobs": 11.8,
       "in_cv": false
     },
     {
-      "name": "Claude",
-      "count": 1,
-      "pct_of_jobs": 20,
-      "in_cv": false
+      "name": "Generative AI",
+      "count": 2,
+      "pct_of_jobs": 11.8,
+      "in_cv": true
     },
     {
-      "name": "Customer.io",
-      "count": 1,
-      "pct_of_jobs": 20,
-      "in_cv": false
+      "name": "Java",
+      "count": 2,
+      "pct_of_jobs": 11.8,
+      "in_cv": true
     },
     {
-      "name": "Go High Level",
-      "count": 1,
-      "pct_of_jobs": 20,
+      "name": "JavaScript",
+      "count": 2,
+      "pct_of_jobs": 11.8,
       "in_cv": false
     }
   ],
   "top3_hot": [
     {
-      "name": "n8n",
-      "pct_of_jobs": 100,
-      "why_it_matters": "זהו הכלי המוביל כיום בשוק לאוטומציות מורכבות וזכה לביקוש אדיר בכל משרות האוטומציה שנתוחו."
-    },
-    {
-      "name": "APIs",
-      "pct_of_jobs": 80,
-      "why_it_matters": "יכולת חיבור ושילוב של מערכות חיצוניות היא בסיס קריטי לפיתוח מוצלח של סוכני בינה מלאכותית ואוטומציות."
-    },
-    {
       "name": "LLM",
-      "pct_of_jobs": 80,
-      "why_it_matters": "מודלי שפה גדולים הם הליבה של משרות פיתוח הבינה המלאכותית בשוק כיום."
+      "pct_of_jobs": 41.2,
+      "why_it_matters": "שפה מפה טכנולוגית מרכזית לפיתוח מערכות בינה מלאכותית יוצרת ומודלים גנרטיביים מודרניים"
+    },
+    {
+      "name": "Python",
+      "pct_of_jobs": 35.3,
+      "why_it_matters": "שפת התכנות הסטנדרטית לפיתוח תשתיות אוטומציה מודלים ועיבוד נתונים בעולם הבינה המלאכותית"
+    },
+    {
+      "name": "n8n",
+      "pct_of_jobs": 29.4,
+      "why_it_matters": "כלי אוטומציה מוביל ומתקדם המשלב קוד פתוח ויכולות בינה מלאכותית לפיתוח תהליכים עסקיים"
     }
   ],
   "gap_skills": [
     {
       "name": "n8n",
-      "reason": "חסר בקורות החיים למרות שהוא הכלי המבוקש ביותר בשוק כיום לאוטומציות.",
-      "expected_impact": "יפתח בפניך דלתות למשרות אוטומציה רבות הדורשות ניסיון מעשי בכלי זה."
+      "reason": "חסר בקורות החיים למרות דרישת שוק גבוהה המדגישה יכולות אוטומציה מתקדמות",
+      "expected_impact": "יכולת להשתלב במשרות המשלבות פיתוח תוכנה עם אוטומציה עסקית מתקדמת"
     },
     {
-      "name": "Make",
-      "reason": "כלי אוטומציה פופולרי מאוד המופיע ברוב משרות האוטומציה בשוק.",
-      "expected_impact": "יגדיל משמעותית את רפרטואר הכלים שלך מול מעסיקים המחפשים מומחי אינטגרציה."
+      "name": "APIs",
+      "reason": "נדרש לחיבור בין מודלי בינה מלאכותית ומערכות צד שלישי שונות",
+      "expected_impact": "הבנה מעמיקה יותר באינטגרציה של מערכות ובניית ארכיטקטורת תוכנה פתוחה"
     },
     {
-      "name": "Zapier",
-      "reason": "כלי בסיסי ונפוצותו גבוהה מאוד במגוון רחב של ארגונים.",
-      "expected_impact": "יאפשר לך לתת מענה לדרישות בסיסיות של אינטגרציות מהירות בכל ארגון."
+      "name": "CI/CD",
+      "reason": "כלי תשתית קריטיים להטמעה וניהול מחזור חיים של מוצרי תוכנה ובינה מלאכותית",
+      "expected_impact": "הצגת פרופיל מקצועי המותאם לדרישות הנדסת תוכנה תעשייתיות מודרניות"
     }
   ],
   "syllabus": [
     {
       "skill": "n8n",
       "topics": [
-        "הכרת ממשק וארכיטקטורה",
-        "יצירת וורקפלו מורכב",
-        "חיבור וובאהוקס ומערכות צד שלישי"
+        "בניית תהליכי אוטומציה מורכבים",
+        "חיבור מודלי בינה מלאכותית וסוכנים חכמים",
+        "ניהול אינטגרציות ואירועים"
       ],
       "resources": [
         {
-          "title": "תיעוד רשמי של n8n",
+          "title": "n8n Documentation",
           "url": "https://docs.n8n.io/"
+        },
+        {
+          "title": "n8n Community Courses",
+          "url": "https://n8n.io/courses/"
         }
       ]
     }
   ],
-  "weekly_task": "התקנת n8n מקומית ובניית תהליך אוטומציה בסיסי המקבל נתונים מ-API חיצוני ושומר אותם.",
+  "weekly_task": "צור תהליך אוטומציה בסיסי בתוך כלי האוטומציה המקשר בין בקשת משתמש למודל שפה חיצוני באמצעות קריאת רשת",
   "mini_project": {
-    "title": "בוט התראות אוטומטי",
-    "description": "בניית תהליך אוטומציה ב-n8n המנטר מידע חדש ושולח התראה מותאמת אישית.",
+    "title": "סוכן אוטומציה משולב",
+    "description": "פיתוח מערכת אוטומציה המקבלת פניות מלקוחות מנתחת אותן בעזרת מודל שפה ומעדכנת מסד נתונים אוטומטית",
     "skills_used": [
       "n8n",
-      "APIs",
-      "JSON"
+      "Python",
+      "APIs"
     ]
   }
 }
