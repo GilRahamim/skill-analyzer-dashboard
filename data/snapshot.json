@@ -1,180 +1,161 @@
 {
   "version": 1,
-  "run_at": "2026-12-07T13:40:29.003Z",
-  "run_id": "46",
-  "total_jobs": 25,
-  "new_jobs": 25,
+  "run_at": "2026-12-07T14:07:11.068Z",
+  "run_id": "48",
+  "total_jobs": 35,
+  "new_jobs": 35,
   "by_source": {
     "lever": 5,
     "comeet": 2,
     "manual": 5,
-    "serpapi": 12,
-    "greenhouse": 1
+    "serpapi": 13,
+    "greenhouse": 2,
+    "linkedin": 8
   },
   "top_skills": [
     {
       "name": "Python",
-      "count": 12,
-      "pct_of_jobs": 48,
+      "count": 17,
+      "pct_of_jobs": 48.6,
       "in_cv": true
     },
     {
       "name": "LLM",
-      "count": 7,
-      "pct_of_jobs": 28,
+      "count": 9,
+      "pct_of_jobs": 25.7,
       "in_cv": true
     },
     {
-      "name": "n8n",
-      "count": 5,
+      "name": "C++",
+      "count": 7,
       "pct_of_jobs": 20,
-      "in_cv": false
+      "in_cv": true
     },
     {
-      "name": "RAG",
-      "count": 5,
+      "name": "Linux",
+      "count": 7,
       "pct_of_jobs": 20,
       "in_cv": true
     },
     {
       "name": "Machine Learning",
-      "count": 4,
-      "pct_of_jobs": 16,
+      "count": 6,
+      "pct_of_jobs": 17.1,
+      "in_cv": true
+    },
+    {
+      "name": "SQL",
+      "count": 6,
+      "pct_of_jobs": 17.1,
+      "in_cv": true
+    },
+    {
+      "name": "n8n",
+      "count": 5,
+      "pct_of_jobs": 14.3,
+      "in_cv": false
+    },
+    {
+      "name": "RAG",
+      "count": 5,
+      "pct_of_jobs": 14.3,
       "in_cv": true
     },
     {
       "name": "APIs",
-      "count": 3,
-      "pct_of_jobs": 12,
+      "count": 4,
+      "pct_of_jobs": 11.4,
       "in_cv": false
     },
     {
-      "name": "C++",
-      "count": 3,
-      "pct_of_jobs": 12,
+      "name": "CI/CD",
+      "count": 4,
+      "pct_of_jobs": 11.4,
+      "in_cv": false
+    },
+    {
+      "name": "Docker",
+      "count": 4,
+      "pct_of_jobs": 11.4,
       "in_cv": true
     },
     {
-      "name": "CI/CD",
+      "name": "Git",
+      "count": 4,
+      "pct_of_jobs": 11.4,
+      "in_cv": true
+    },
+    {
+      "name": "TypeScript",
+      "count": 4,
+      "pct_of_jobs": 11.4,
+      "in_cv": true
+    },
+    {
+      "name": "JavaScript",
       "count": 3,
-      "pct_of_jobs": 12,
+      "pct_of_jobs": 8.6,
       "in_cv": false
     },
     {
       "name": "LangChain",
       "count": 3,
-      "pct_of_jobs": 12,
+      "pct_of_jobs": 8.6,
       "in_cv": true
-    },
-    {
-      "name": "Linux",
-      "count": 3,
-      "pct_of_jobs": 12,
-      "in_cv": true
-    },
-    {
-      "name": "Make",
-      "count": 3,
-      "pct_of_jobs": 12,
-      "in_cv": false
-    },
-    {
-      "name": "Zapier",
-      "count": 3,
-      "pct_of_jobs": 12,
-      "in_cv": false
-    },
-    {
-      "name": "AI agents",
-      "count": 2,
-      "pct_of_jobs": 8,
-      "in_cv": true
-    },
-    {
-      "name": "Angular",
-      "count": 2,
-      "pct_of_jobs": 8,
-      "in_cv": false
-    },
-    {
-      "name": "C#",
-      "count": 2,
-      "pct_of_jobs": 8,
-      "in_cv": false
     }
   ],
   "top3_hot": [
     {
       "name": "Python",
-      "pct_of_jobs": 48,
-      "why_it_matters": "שפת הבסיס המרכזית לפיתוח מערכות בינה מלאכותית ואוטומציה בשוק."
+      "pct_of_jobs": 48.6,
+      "why_it_matters": "שפת הבסיas המרכזית לפיתוח מערכות בינה מלאכותית ואוטומציה בשוק"
     },
     {
       "name": "LLM",
-      "pct_of_jobs": 28,
-      "why_it_matters": "דרישת ליבה לשילוב מודלי שפה גדולים בארגונים."
+      "pct_of_jobs": 25.7,
+      "why_it_matters": "הטכנולוגיה המבוקשת ביותר כיום לשילוב מודלי שפה גדולים בארגונים"
     },
     {
-      "name": "n8n",
+      "name": "C++",
       "pct_of_jobs": 20,
-      "why_it_matters": "כלי אוטומציה מוביל המבוקש מאוד לבניית תהליכי עבודה עסקיים."
+      "why_it_matters": "נדרשת לפיתוח מערכות הדורשות ביצועים גבוהים ואופטימיזציה"
     }
   ],
   "gap_skills": [
     {
       "name": "n8n",
-      "reason": "חסר בקורות החיים אך מופיע ב20 אחוז משרות האוטומציה.",
-      "expected_impact": "יפתח דלתות למשרות המשלבות פיתוח קוד עם כלי אוטומציה מתקדמים."
-    },
-    {
-      "name": "APIs",
-      "reason": "חיוני לחיבור בין מערכות בינה מלאכותית ושירותי צד שלישי.",
-      "expected_impact": "ישפר את היכולת לבנות אינטגרציות יציבות ומהירות."
+      "reason": "כלי אוטומציה מוביל שחסר בקורות החיים שלך ונדרש למשרות אוטומציה",
+      "expected_impact": "יגדיל משמעותית את ההתאמה למשרות המשלבות פיתוח עם אוטומציה עסקיות"
     },
     {
       "name": "CI/CD",
-      "reason": "נדרש להטמעה אוטומטית ובטוחה של קוד וסביבות פרודקשן.",
-      "expected_impact": "יציג פרופיל מקצועי מתאים לתקני פיתוח תוכנה מודרניים."
+      "reason": "כלי פיתוח סטנדרטיים לתשתיות שלא מופיעים כרגע בניסיון שלך",
+      "expected_impact": "יציג יכולת עבודה בסביבת פרודקשן ופיתוח תוכנה מקצועית"
     }
   ],
   "syllabus": [
     {
       "skill": "n8n",
       "topics": [
-        "הכרת ממשק n8n וניהול צמתים",
-        "יצירת תהליכי אוטומציה מורכבים",
-        "חיבור לממשקי תכנות יישומים חיצוניים"
+        "הכרת ממשק ונוסחאות",
+        "בניית תהליכי אוטומציה מורכבים",
+        "חיבור API חיצוניים"
       ],
       "resources": [
         {
-          "title": "תיעוד רשמי של n8n",
+          "title": "n8n Documentation",
           "url": "https://docs.n8n.io/"
-        }
-      ]
-    },
-    {
-      "skill": "APIs",
-      "topics": [
-        "עבודה עם פרוטוקול HTTP",
-        "קריאות GET ו POST",
-        "טיפול בשגיאות ואבטחת מידע בסיסית"
-      ],
-      "resources": [
-        {
-          "title": "מדריך פיתוח ממשקי תכנות יישומים של MDN",
-          "url": "https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Client-side_web_APIs/Introduction"
         }
       ]
     }
   ],
-  "weekly_task": "התקנת n8n מקומית ובניית תהליך אוטומציה בסיסי המקבל בקשה ומחזיר תשובה ממודל שפה.",
+  "weekly_task": "צור תהליך אוטומציה בסיסי באמצעות n8n המקבל נתונים מ־API חיצוני ושומר אותם במסד נתונים",
   "mini_project": {
-    "title": "סוכן אוטומציה חכם עם n8n וממשק תכנות יישומים",
-    "description": "בניית תהליך אוטומציה המקבל נתונים ממקור כלשהו, מעבד אותם בעזרת סקריפט פייתון או קריאה למודל שפה, ושומר את התוצאה ביעד סופי.",
+    "title": "מערכת אוטומציה עסקית עם n8n",
+    "description": "בניית תהליך אוטומציה מקצה לקצה המשלב קריאות API ועיבוד נתונים אוטומטי",
     "skills_used": [
       "n8n",
-      "APIs",
-      "Python"
+      "APIs"
     ]
   }
 }
