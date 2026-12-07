@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "run_at": "2026-12-07T12:41:20.190Z",
-  "run_id": "30",
+  "run_at": "2026-12-07T12:48:33.404Z",
+  "run_id": "40",
   "total_jobs": 5,
   "new_jobs": 5,
   "by_source": {
@@ -9,10 +9,28 @@
   },
   "top_skills": [
     {
+      "name": "n8n",
+      "count": 5,
+      "pct_of_jobs": 100,
+      "in_cv": false
+    },
+    {
+      "name": "APIs",
+      "count": 4,
+      "pct_of_jobs": 80,
+      "in_cv": false
+    },
+    {
       "name": "LLM",
       "count": 4,
       "pct_of_jobs": 80,
       "in_cv": true
+    },
+    {
+      "name": "Make",
+      "count": 3,
+      "pct_of_jobs": 60,
+      "in_cv": false
     },
     {
       "name": "Python",
@@ -25,6 +43,12 @@
       "count": 3,
       "pct_of_jobs": 60,
       "in_cv": true
+    },
+    {
+      "name": "Zapier",
+      "count": 3,
+      "pct_of_jobs": 60,
+      "in_cv": false
     },
     {
       "name": "JavaScript",
@@ -33,89 +57,120 @@
       "in_cv": false
     },
     {
-      "name": "LangChain",
+      "name": "REST APIs",
+      "count": 2,
+      "pct_of_jobs": 40,
+      "in_cv": false
+    },
+    {
+      "name": "AI agents",
       "count": 1,
       "pct_of_jobs": 20,
       "in_cv": true
     },
     {
-      "name": "LangGraph",
+      "name": "AI APIs",
       "count": 1,
       "pct_of_jobs": 20,
-      "in_cv": true
+      "in_cv": false
     },
     {
-      "name": "Machine Learning",
+      "name": "BigQuery",
       "count": 1,
       "pct_of_jobs": 20,
-      "in_cv": true
+      "in_cv": false
     },
     {
-      "name": "SQL",
+      "name": "Claude",
       "count": 1,
       "pct_of_jobs": 20,
-      "in_cv": true
+      "in_cv": false
     },
     {
-      "name": "TypeScript",
+      "name": "Customer.io",
       "count": 1,
       "pct_of_jobs": 20,
-      "in_cv": true
+      "in_cv": false
+    },
+    {
+      "name": "Go High Level",
+      "count": 1,
+      "pct_of_jobs": 20,
+      "in_cv": false
     }
   ],
   "top3_hot": [
     {
+      "name": "n8n",
+      "pct_of_jobs": 100,
+      "why_it_matters": "זהו הכלי המוביל בשוק האוטומציות כיום, המופיע בכל משרות ניתוח השוק ומהווה בסיס לפיתוח תהליכים מורכבים."
+    },
+    {
+      "name": "APIs",
+      "pct_of_jobs": 80,
+      "why_it_matters": "יכולת חיבור ואינטגרציה בין מערכות חיצוניות היא דרישת סף מרכזית עבור מפתחי אוטומציה ובינה מלאכותית."
+    },
+    {
       "name": "LLM",
       "pct_of_jobs": 80,
-      "why_it_matters": "מדובר במיומנות הנדרשת ביותר בשוק עבור מפתחי בינה מלאכותית בתחילת הדרך, המהווה את הבסיס לפיתוח מערכות חכמות."
-    },
-    {
-      "name": "Python",
-      "pct_of_jobs": 60,
-      "why_it_matters": "שפת התכנות המרכזית לפיתוח מודלים, אוטומציות וסוכני בינה מלאכותית."
-    },
-    {
-      "name": "RAG",
-      "pct_of_jobs": 60,
-      "why_it_matters": "ארכיטקטורה קריטית לחיבור מודלי שפה למידע פנים ארגוני, תחום מבוקש מאוד במשרות ג'וניור."
+      "why_it_matters": "מודלי שפה גדולים הם ליבת העשייה של מהנדסי בינה מלאכותית ומשולבים ברוב המוחלט של המשרות החדשות."
     }
   ],
   "gap_skills": [
     {
-      "name": "JavaScript",
-      "reason": "חסר בקורות החיים ומופיע בקרב ארבעים אחוז מהמשרות, נדרש לפיתוח ממשקי משתמש ואינטגרציות ווב.",
-      "expected_impact": "יכולת לפתוח משרות המשלבות פיתוח צד לקוח לצד מערכות הבינה המלאכותית."
+      "name": "n8n",
+      "reason": "הכלי מופיע בכל המשרות שנתחמו ואינו נוכח בקורות החיים של המועמד.",
+      "expected_impact": "פתיחת דלת למשרות אוטומציה מתקדמות והוכחת יכולת עבודה עם כלי האוטומציה הפופולרי ביותר."
     },
     {
-      "name": "TypeScript",
-      "reason": "מופיע בדרישות השוק אך אינו מופיע בקורות החיים של המועמד.",
-      "expected_impact": "יתרון משמעותי בחברות טכנולוגיה המפתחות סביב סביבת פיתוח מודרנית מטיפוס מוגדר."
+      "name": "APIs",
+      "reason": "חסר בולט בקורות החיים למרות דרישה גבוהה מאוד בשוק לשילוב מערכות.",
+      "expected_impact": "שיפור משמעותי ביכולת לבנות אינטגרציות מורכבות מעבר למערכות מדף."
+    },
+    {
+      "name": "Make",
+      "reason": "כלי אוטומציה מוביל נוסף המבוקש בשוק ונמצא בפער מול קורות החיים.",
+      "expected_impact": "הרחבת סל הכלים והגשת מועמדות למשרות הדורשות ניסיון בפלטפורמה זו."
     }
   ],
   "syllabus": [
     {
-      "skill": "JavaScript",
+      "skill": "n8n",
       "topics": [
-        "יסודות השפה ותחביר מתקדם",
-        "עבודה אסינכרונית ופונקציות חץ",
-        "אינטגרציה עם ממשקי תכנות יישומים ברשת"
+        "הכרת ממשק העבודה וצורות הפעלה",
+        "יצירת וורקפלואו בסיסי עם טריגרים ופעולות",
+        "עבודה עם Webhooks וחיבור למערכות חיצוניות"
       ],
       "resources": [
         {
-          "title": "מדריך JavaScript ב-MDN",
-          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+          "title": "תיעוד רשמי של n8n",
+          "url": "https://docs.n8n.io/"
+        }
+      ]
+    },
+    {
+      "skill": "APIs",
+      "topics": [
+        "הבנת פרוטוקול HTTP ושיטות בקשה ושליפה",
+        "עבודה עם כותרות, פרמטרים וקודי סטטוס",
+        "שימוש בפייתון לשליחת בקשות API"
+      ],
+      "resources": [
+        {
+          "title": "מדריך פייתון לבקשות",
+          "url": "https://docs.python-requests.org/"
         }
       ]
     }
   ],
-  "weekly_task": "לתרגל פיתוח סקריפט בסיסי ב-JavaScript לביצוע קריאות רשת אל ממשק תכנות יישומים של מודל שפה.",
+  "weekly_task": "התקנת n8n בסביבה מקומית באמצעות דוקר ויצירת תהליך אוטומציה ראשון ששולף נתונים מ-API ציבורי.",
   "mini_project": {
-    "title": "לוח בקרה מבוסס ווב למעקב משרות",
-    "description": "בניית ממשק משתמש פשוט ב-JavaScript המציג את נתוני סוכן חיפוש המשרות שפותח בפייתון.",
+    "title": "בוט אוטומציה המשלב API ומודל שפה",
+    "description": "בניית תהליך עבודה ב-n8n או בפייתון המקבל בקשה מלקוח דרך Webhook, שולף מידע מ-API חיצוני ומעבד אותו באמצעות מודל שפה.",
     "skills_used": [
-      "JavaScript",
-      "Python",
-      "Streamlit"
+      "n8n",
+      "APIs",
+      "LLM"
     ]
   }
 }
