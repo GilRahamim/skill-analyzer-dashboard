@@ -1,1 +1,174 @@
-{"version":1,"run_at":"2026-12-07T00:00:00.000Z","run_id":"seed","total_jobs":0,"new_jobs":0,"by_source":{},"top_skills":[],"top3_hot":[],"gap_skills":[],"syllabus":[],"weekly_task":"Waiting for the first run","mini_project":{"title":"-","description":"-"}}
+{
+  "version": 1,
+  "run_at": "2026-12-07T12:28:40.700Z",
+  "run_id": "23",
+  "total_jobs": 1,
+  "new_jobs": 1,
+  "by_source": {
+    "manual": 1
+  },
+  "top_skills": [
+    {
+      "name": "AWS",
+      "count": 1,
+      "pct_of_jobs": 100,
+      "in_cv": false
+    },
+    {
+      "name": "Docker",
+      "count": 1,
+      "pct_of_jobs": 100,
+      "in_cv": true
+    },
+    {
+      "name": "Git",
+      "count": 1,
+      "pct_of_jobs": 100,
+      "in_cv": true
+    },
+    {
+      "name": "Kubernetes",
+      "count": 1,
+      "pct_of_jobs": 100,
+      "in_cv": false
+    },
+    {
+      "name": "LangChain",
+      "count": 1,
+      "pct_of_jobs": 100,
+      "in_cv": true
+    },
+    {
+      "name": "LLM",
+      "count": 1,
+      "pct_of_jobs": 100,
+      "in_cv": true
+    },
+    {
+      "name": "N8n",
+      "count": 1,
+      "pct_of_jobs": 100,
+      "in_cv": false
+    },
+    {
+      "name": "Python",
+      "count": 1,
+      "pct_of_jobs": 100,
+      "in_cv": true
+    },
+    {
+      "name": "RAG",
+      "count": 1,
+      "pct_of_jobs": 100,
+      "in_cv": true
+    },
+    {
+      "name": "REST APIs",
+      "count": 1,
+      "pct_of_jobs": 100,
+      "in_cv": false
+    },
+    {
+      "name": "SQL",
+      "count": 1,
+      "pct_of_jobs": 100,
+      "in_cv": true
+    },
+    {
+      "name": "TypeScript",
+      "count": 1,
+      "pct_of_jobs": 100,
+      "in_cv": true
+    }
+  ],
+  "top3_hot": [
+    {
+      "name": "Python",
+      "pct_of_jobs": 100,
+      "why_it_matters": "שפת הבסיas המרכזית לפיתוח מערכות בינה מלאכותית ואוטומציה."
+    },
+    {
+      "name": "LLM",
+      "pct_of_jobs": 100,
+      "why_it_matters": "טכנולוגיית ליבה לפיתוח יישומים מבוססי מודלי שפה גדולים."
+    },
+    {
+      "name": "Docker",
+      "pct_of_jobs": 100,
+      "why_it_matters": "כלי חיוני לאריזה והרצת יישומים בסביבות עבודה שונות."
+    }
+  ],
+  "gap_skills": [
+    {
+      "name": "AWS",
+      "reason": "חסר בקורות החיים ונדרש לפריסת יישומי ענן.",
+      "expected_impact": "יכולת לתכנן ולנהל ארכיטקטורת ענן עבור מודלי בינה מלאכותית."
+    },
+    {
+      "name": "Kubernetes",
+      "reason": "חסר בקורות החיים ונדרש לניהול קונטיינרים מתקדם.",
+      "expected_impact": "יתרון בולט בראיונות עבודה לתפקידי תשתיות בינה מלאכותית."
+    },
+    {
+      "name": "N8n",
+      "reason": "חסר בקורות החיים ונדרש לאוטומציות מתקדמות.",
+      "expected_impact": "יכולת בניית תהליכי עבודה אוטומטיים וחיבור בין מערכות שונות."
+    }
+  ],
+  "syllabus": [
+    {
+      "skill": "AWS",
+      "topics": [
+        "EC2",
+        "S3",
+        "Lambda",
+        "IAM"
+      ],
+      "resources": [
+        {
+          "title": "AWS Documentation",
+          "url": "https://docs.aws.amazon.com/"
+        }
+      ]
+    },
+    {
+      "skill": "Kubernetes",
+      "topics": [
+        "Pods",
+        "Deployments",
+        "Services",
+        "kubectl"
+      ],
+      "resources": [
+        {
+          "title": "Kubernetes Documentation",
+          "url": "https://kubernetes.io/docs/"
+        }
+      ]
+    },
+    {
+      "skill": "N8n",
+      "topics": [
+        "Workflows",
+        "Webhooks",
+        "Nodes integration"
+      ],
+      "resources": [
+        {
+          "title": "N8n Documentation",
+          "url": "https://docs.n8n.io/"
+        }
+      ]
+    }
+  ],
+  "weekly_task": "התקנת כלי פיתוח והרצת קונטיינר בסיסי באמצעות Docker עם קוד Python.",
+  "mini_project": {
+    "title": "אוטומציית ענן בסיסית",
+    "description": "בניית תהליך אוטומטי המעלה קובץ ל-AWS S3 באמצעות סקריפט Python בתוך קונטיינר Docker.",
+    "skills_used": [
+      "AWS",
+      "Docker",
+      "Python"
+    ]
+  }
+}
