@@ -1,166 +1,194 @@
 {
   "version": 1,
-  "run_at": "2026-12-07T14:37:26.911Z",
-  "run_id": "49",
-  "total_jobs": 24,
-  "new_jobs": 24,
+  "run_at": "2026-12-08T15:05:19.015Z",
+  "run_id": "50",
+  "total_jobs": 30,
+  "new_jobs": 30,
   "by_source": {
     "lever": 5,
     "comeet": 2,
-    "serpapi": 2,
+    "serpapi": 7,
     "greenhouse": 2,
-    "linkedin": 13
+    "linkedin": 14
   },
   "top_skills": [
     {
       "name": "Python",
-      "count": 14,
-      "pct_of_jobs": 58.3,
+      "count": 15,
+      "pct_of_jobs": 50,
       "in_cv": true
     },
     {
       "name": "C++",
       "count": 10,
-      "pct_of_jobs": 41.7,
+      "pct_of_jobs": 33.3,
       "in_cv": true
     },
     {
       "name": "Linux",
       "count": 8,
-      "pct_of_jobs": 33.3,
+      "pct_of_jobs": 26.7,
       "in_cv": true
     },
     {
       "name": "SQL",
       "count": 6,
-      "pct_of_jobs": 25,
+      "pct_of_jobs": 20,
+      "in_cv": true
+    },
+    {
+      "name": "TypeScript",
+      "count": 6,
+      "pct_of_jobs": 20,
       "in_cv": true
     },
     {
       "name": "Git",
       "count": 5,
-      "pct_of_jobs": 20.8,
-      "in_cv": true
-    },
-    {
-      "name": "TypeScript",
-      "count": 5,
-      "pct_of_jobs": 20.8,
+      "pct_of_jobs": 16.7,
       "in_cv": true
     },
     {
       "name": "AWS",
       "count": 4,
-      "pct_of_jobs": 16.7,
+      "pct_of_jobs": 13.3,
       "in_cv": false
     },
     {
       "name": "Docker",
       "count": 4,
-      "pct_of_jobs": 16.7,
+      "pct_of_jobs": 13.3,
+      "in_cv": true
+    },
+    {
+      "name": "Java",
+      "count": 4,
+      "pct_of_jobs": 13.3,
       "in_cv": true
     },
     {
       "name": "Machine Learning",
       "count": 4,
-      "pct_of_jobs": 16.7,
+      "pct_of_jobs": 13.3,
       "in_cv": true
     },
     {
       "name": "CI/CD",
       "count": 3,
-      "pct_of_jobs": 12.5,
+      "pct_of_jobs": 10,
       "in_cv": false
     },
     {
       "name": "Go",
       "count": 3,
-      "pct_of_jobs": 12.5,
+      "pct_of_jobs": 10,
       "in_cv": false
-    },
-    {
-      "name": "Java",
-      "count": 3,
-      "pct_of_jobs": 12.5,
-      "in_cv": true
     },
     {
       "name": "React",
       "count": 3,
-      "pct_of_jobs": 12.5,
+      "pct_of_jobs": 10,
       "in_cv": true
     },
     {
-      "name": "JavaScript",
+      "name": "Angular",
       "count": 2,
-      "pct_of_jobs": 8.3,
+      "pct_of_jobs": 6.7,
       "in_cv": false
     },
     {
-      "name": "Jira",
+      "name": "C#",
       "count": 2,
-      "pct_of_jobs": 8.3,
+      "pct_of_jobs": 6.7,
       "in_cv": false
     }
   ],
   "top3_hot": [
     {
       "name": "Python",
-      "pct_of_jobs": 58.3,
-      "why_it_matters": "שפת הבסיas המרכזית לפיתוח מערכות בינה מלאכותית ואוטומציה המופיעה ברוב המוחלט של המשרות בשוק"
+      "pct_of_jobs": 50,
+      "why_it_matters": "שפת הבסיas המרכזית לפיתוח מערכות בינה מלאכותית ואוטומציה, המופיעה במחצית מכלל המשרות בשוק."
     },
     {
       "name": "C++",
-      "pct_of_jobs": 41.7,
-      "why_it_matters": "נדרשת עבור מערכות בזמן אמת ויישומים הדורשים ביצועים גבוהים בהנדסת תוכנה"
+      "pct_of_jobs": 33.3,
+      "why_it_matters": "שפה חזקה המבוקשת לפיתוח מערכות הדורשות ביצועים גבוהים בזמן אמת, הרלוונטית מאוד לרקע שלך במערכות חומרה."
     },
     {
       "name": "Linux",
-      "pct_of_jobs": 33.3,
-      "why_it_matters": "סביבת ההפעלה המרכזית להרצת מודלים ותשתיות ענן בשוק"
+      "pct_of_jobs": 26.7,
+      "why_it_matters": "מערכת ההפעלה המובילה לפריסת מודלים של בינה מלאכותית ותשתיות ענן, המהווה דרישת חובה לתפקידי פיתוח."
     }
   ],
   "gap_skills": [
     {
       "name": "AWS",
-      "reason": "חסר בקורות החיים אך נדרש במספר משמעותי של משרות תשתיות וענן",
-      "expected_impact": "יפתח בפניך אפשרויות להשתלב במשרות המשלבות פיתוח והרצת מודלים בענן"
+      "reason": "שירותי הענן של אמזון חיוניים לפריסה ולניהול של יישומי בינה מלאכותית בקנה מידה רחב.",
+      "expected_impact": "יגדיל משמעותית את התאמת קורות החיים לדרישות המשרות בשוק הענן והבינה המלאכותית."
     },
     {
       "name": "CI/CD",
-      "reason": "כלי מרכזי באוטומציה של תהליכי פיתוח והטמעה שאינו מוזכר בקורות החיים",
-      "expected_impact": "ישפר דרמטית את ההבנה שלך בתהליכי פרודקשן ועבודה צוותית מודרנית"
+      "reason": "כלים לפיתוח והטמעה אוטומטית נדרשים בכל צוות פיתוח מודרני.",
+      "expected_impact": "ישפר את ההבנה שלך בתהליכי העבודה ההנדסיים מהקוד ועד לייצור."
     },
     {
       "name": "Kubernetes",
-      "reason": "כלי סטנדרטי לניהול קונטיינרים ופריסת שירותי בינה מלאכותית בסקל",
-      "expected_impact": "יתרון משמעותי במשרות פודקשן אבטחה ותשתיות מתקדמות"
+      "reason": "כלי מרכזי לניהול קונטיינרים המשמש להרצת מערכות בינה מלאכותית מורכבות בסביבת ייצור.",
+      "expected_impact": "יציג יכולות מתקדמות בניהול תשתיות ויבלט את קורות החיים שלך לטובה."
     }
   ],
   "syllabus": [
     {
       "skill": "AWS",
       "topics": [
-        "IAM and Security",
-        "EC2 and S3",
-        "Lambda and Serverless"
+        "הכרת שירותי הליבה כגון EC2 ו S3",
+        "הרצת מודלים של בינה מלאכותית בענן",
+        "ניהול הרשאות ואבטחה בסיסית"
       ],
       "resources": [
         {
-          "title": "AWS Documentation",
-          "url": "https://docs.aws.amazon.com/"
+          "title": "מדריך למתחילים בשירותי אמזון",
+          "url": "https://aws.amazon.com/getting-started/"
+        }
+      ]
+    },
+    {
+      "skill": "CI/CD",
+      "topics": [
+        "עקרונות אינטגרציה רציפה",
+        "שימוש בפעולות אוטומטיות בגיט",
+        "בדיקות אוטומטיות לקוד בינה מלאכותית"
+      ],
+      "resources": [
+        {
+          "title": "תיעוד רשמי לפעולות אוטומטיות בגיט",
+          "url": "https://docs.github.com/en/actions"
+        }
+      ]
+    },
+    {
+      "skill": "Kubernetes",
+      "topics": [
+        "מושגי יסוד וארכיטקטורה",
+        "ניהול פודים וקונטיינרים",
+        "פריסת יישומים פשוטה"
+      ],
+      "resources": [
+        {
+          "title": "תיעוד רשמי של קוברנטיס",
+          "url": "https://kubernetes.io/docs/tutorials/hello-minikube/"
         }
       ]
     }
   ],
-  "weekly_task": "הקמת חשבון ניסיון ב-AWS והרצת סקריפט פייתון פשוט שמעלה קובץ ל-S3",
+  "weekly_task": "הקמת חשבון ניסיון בשירותי אמזון והרצת סקריפט פייתון פשוט המעלה ומוריד קובץ משירות האחסון.",
   "mini_project": {
-    "title": "פריסת מערכת RAG לענן",
-    "description": "העלאת פרויקט ה-RAG הקיים שלך לשירותי ענן של AWS כולל יצירת API בסיסי",
+    "title": "פריסת עוזר חכם לענן",
+    "description": "אריזת פרויקט אחזור המידע המקומי שלך בתוך מעטפת קונטיינר והעלאתו לסביבת ענן ניסיונית.",
     "skills_used": [
       "AWS",
-      "Python",
-      "Docker"
+      "Docker",
+      "Python"
     ]
   }
 }
